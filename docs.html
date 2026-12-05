@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Docs — CLUSTR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="CLUSTR Logo" />
+        <span>CLUSTR</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="docs.html" class="active">Docs</a>
+        <a href="changelog.html">Releases</a>
+        <a href="https://github.com/ayumadeit/CLUSTR" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/ayush-linked/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="badge">Quick Start</div>
+        <h1 style="text-align: left; font-size: clamp(1.9rem, 4vw, 2.8rem);">CLI &amp; Desktop Docs</h1>
+        <p class="section-sub">Get started with CLUSTR in under a minute.</p>
+
+        <h3 style="margin-bottom: 10px;">CLI Commands</h3>
+        <div class="code-block" style="margin-bottom: 28px;">
+# Scan a directory without modifying anything<br/>
+clustr scan ~/Downloads<br/><br/>
+# Preview organization changes<br/>
+clustr organize ~/Downloads --dry-run<br/><br/>
+# Organize a directory (and optionally subdirectories)<br/>
+clustr organize ~/Downloads<br/>
+clustr organize ~/Downloads --recursive<br/><br/>
+# Undo the latest organization<br/>
+clustr undo<br/><br/>
+# View transaction history &amp; config<br/>
+clustr history<br/>
+clustr config
+        </div>
+
+        <h3 style="margin-bottom: 10px;">Build from Source</h3>
+        <div class="code-block">
+git clone https://github.com/ayumadeit/CLUSTR.git<br/>
+cd CLUSTR<br/>
+cargo install --path .
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      CLUSTR · MIT License · Made by Ayush Anand
+    </div>
+  </footer>
+</body>
+</html>

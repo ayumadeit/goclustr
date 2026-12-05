@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Features — CLUSTR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="CLUSTR Logo" />
+        <span>CLUSTR</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="features.html" class="active">Features</a>
+        <a href="docs.html">Docs</a>
+        <a href="changelog.html">Releases</a>
+        <a href="https://github.com/ayumadeit/CLUSTR" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/ayush-linked/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="badge">Architecture &amp; Capabilities</div>
+        <h1 style="text-align: left; font-size: clamp(1.9rem, 4vw, 2.8rem);">Everything CLUSTR does</h1>
+        <p class="section-sub">Engineered in Rust for zero-compromise file safety and speed.</p>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-tag">Scanning</div>
+            <h3>Intelligent Directory Scan</h3>
+            <p>Detects file types, counts total files and storage size, skips hidden files, and never follows symlinks by default.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Organization</div>
+            <h3>Duplicate Protection</h3>
+            <p>Never overwrites existing files. Automatically generates unique names like <code>report (1).pdf</code> when collisions occur.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Rollback</div>
+            <h3>Transaction History &amp; Undo</h3>
+            <p>Logs every move to <code>~/.clustr/history.json</code> and verifies destination safety before restoring files.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Preview</div>
+            <h3>Dry-Run Mode</h3>
+            <p>Inspect every planned move with <code>--dry-run</code> before a single file is touched on disk.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Deep Clean</div>
+            <h3>Recursive Mode</h3>
+            <p>Organizes nested subdirectories while automatically ignoring CLUSTR-created category folders.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Cross-Platform</div>
+            <h3>Windows, Linux &amp; macOS</h3>
+            <p>Native binaries for all three platforms, with cross-filesystem move fallback when renaming across drives.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      CLUSTR · MIT License · Made by Ayush Anand
+    </div>
+  </footer>
+</body>
+</html>
