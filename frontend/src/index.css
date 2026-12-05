@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-main: #0B0D10;
+  --color-bg-sidebar: #101318;
+  --color-bg-card: #151A21;
+  --color-bg-elevated: #1B222B;
+  --color-accent: #F97316;
+  --color-accent-hover: #FB923C;
+  --color-text-primary: #F8FAFC;
+  --color-text-secondary: #94A3B8;
+  --color-success: #22C55E;
+  --color-border: #262D36;
+}
+
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI Variable", "Segoe UI", Inter, system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #0B0D10;
+  color: #F8FAFC;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0D10;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262D36;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
